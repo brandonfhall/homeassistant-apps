@@ -1,0 +1,15 @@
+name: Prometheus Node Exporter
+version: "1.0.0"
+slug: prometheus_node_exporter
+description: Host CPU, memory, disk and network metrics for Prometheus
+url: https://github.com/brandonfhall/homeassistant-apps/tree/main/prometheus_node_exporter
+arch:
+  - amd64
+  - aarch64
+startup: services
+init: false
+# Without this, node_network_* would describe the container, not the host.
+host_network: true
+# No "image" key: Home Assistant builds the Dockerfile on the host, so there is
+# no published image to trust. No API, Docker, host PID or device access, so
+# Protection mode stays on.
