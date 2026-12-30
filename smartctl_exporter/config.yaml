@@ -1,0 +1,23 @@
+name: SMART Exporter
+version: "1.0.0"
+slug: smartctl_exporter
+description: Drive health for Prometheus, including a SATA boot drive
+url: https://github.com/brandonfhall/homeassistant-apps/tree/main/smartctl_exporter
+arch:
+  - amd64
+  - aarch64
+startup: services
+init: false
+ports:
+  9633/tcp: 9633
+ports_description:
+  9633/tcp: Prometheus metrics
+# The drive's control channel. Home Assistant refuses apps the storage device
+# (/dev/sda) of the drive it boots from, and skips a path that does not exist.
+devices:
+  - /dev/sg0
+# smartctl reads SATA health with raw ATA commands, which need this. It also
+# allows commands that write or erase, so only the official image runs here.
+privileged:
+  - SYS_RAWIO
+# No "image" key: Home Assistant builds the Dockerfile on the host.

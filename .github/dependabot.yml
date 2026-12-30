@@ -4,6 +4,10 @@ updates:
     directory: /prometheus_node_exporter
     schedule:
       interval: weekly
+  - package-ecosystem: docker
+    directory: /smartctl_exporter
+    schedule:
+      interval: weekly
   - package-ecosystem: github-actions
     directory: /
     schedule:
