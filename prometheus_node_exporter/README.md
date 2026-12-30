@@ -8,7 +8,7 @@ flag.
 
 1. Add `https://github.com/brandonfhall/homeassistant-apps` as an app repository.
 1. Install **Prometheus Node Exporter**. Home Assistant builds it on the host.
-1. Leave **Protection mode** on and **Auto update** off, then start it.
+1. Leave **Protection mode** on and start it.
 1. Check `http://<home-assistant>:9100/metrics`.
 
 ## What it reports
