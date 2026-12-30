@@ -1,5 +1,5 @@
 name: Prometheus Node Exporter
-version: "1.0.0"
+version: "1.0.1"
 slug: prometheus_node_exporter
 description: Host CPU, memory, disk and network metrics for Prometheus
 url: https://github.com/brandonfhall/homeassistant-apps/tree/main/prometheus_node_exporter

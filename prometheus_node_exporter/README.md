@@ -8,7 +8,8 @@ flag.
 
 1. Add `https://github.com/brandonfhall/homeassistant-apps` as an app repository.
 1. Install **Prometheus Node Exporter**. Home Assistant builds it on the host.
-1. Leave **Protection mode** on and start it.
+1. Start it. Home Assistant shows no **Protection mode** switch, because the app
+   requests nothing that needs it off.
 1. Check `http://<home-assistant>:9100/metrics`.
 
 ## What it reports
