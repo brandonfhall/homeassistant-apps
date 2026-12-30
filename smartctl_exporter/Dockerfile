@@ -1,0 +1,7 @@
+# Official Prometheus community image, pinned by digest.
+FROM quay.io/prometheuscommunity/smartctl-exporter:v0.15.0@sha256:a76e08dbf5db4781fefd1ed81c65ad46ae8d2849dae6b6d3acebcde2fc4e59d6
+
+# The image runs as "nobody", which cannot open the drive or use SYS_RAWIO.
+USER root
+
+CMD ["--smartctl.device=/dev/sg0"]

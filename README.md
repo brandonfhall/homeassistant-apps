@@ -5,6 +5,7 @@ around an official image, with as little access as it can work with.
 
 - [Prometheus Node Exporter](prometheus_node_exporter/): host CPU, memory, disk
   and network metrics
+- [SMART Exporter](smartctl_exporter/): drive health, including a SATA boot drive
 
 ## Install
 

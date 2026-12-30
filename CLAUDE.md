@@ -26,7 +26,8 @@ as an app store: `repository.yaml` at the root, one folder per app. Anything on
 
 ```sh
 ./prometheus_node_exporter/test.sh
+./smartctl_exporter/test.sh
 ```
 
-Needs Docker and curl. CI runs it with `shellcheck` and the Home Assistant app
+Both need Docker and curl. CI runs them with `shellcheck` and the Home Assistant app
 linter. None of these run the app inside Home Assistant.
